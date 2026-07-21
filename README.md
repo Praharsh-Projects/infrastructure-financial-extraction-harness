@@ -13,7 +13,7 @@ competing values. It is designed for analytical QA, not for autonomous investmen
 - four versioned prompt definitions: a general baseline (`v1`), an evidence-first candidate
   (`v2`), a line-ledger experiment (`v3`), and a targeted conflict audit (`v4`);
 - three compact synthetic documents covering rail, grid, and highway economics;
-- human-authored gold records with 23 facts and three value conflicts;
+- manually specified gold records with 23 facts and three value conflicts;
 - a strict Pydantic output contract and JSON parser;
 - a local Ollama runner with deterministic sampling settings;
 - dataset-level and case-level evaluation reports;
@@ -42,7 +42,7 @@ flowchart LR
     C --> D["Local Ollama model"]
     D --> E["Strict JSON and schema parser"]
     E --> F["Source and gold evaluator"]
-    G["Human-authored gold facts"] --> F
+    G["Manually specified gold facts"] --> F
     F --> H["JSON, Markdown, and comparison reports"]
 ```
 
@@ -130,7 +130,7 @@ interpretation. See [limitations](docs/LIMITATIONS.md) and the
 
 ```text
 data/documents/       synthetic source documents
-data/gold/            human-authored expected extractions
+data/gold/            manually specified expected extractions
 prompts/              immutable prompt versions
 reports/local/        checked local-model outputs and measurements
 src/                   parser, runner, evaluator, reporting, and CLI

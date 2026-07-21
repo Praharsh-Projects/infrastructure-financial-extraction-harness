@@ -2,7 +2,7 @@
 
 Keep changes evidence-first and reproducible.
 
-1. Add or change a source only with a matching analytical case and human-authored gold record.
+1. Add or change a source only with a matching analytical case and manually specified gold record.
 2. Never overwrite an evaluated prompt version; create the next version instead.
 3. Run `uv run ruff check .`, `uv run ruff format --check .`, `uv run mypy src`, and
    `uv run pytest --cov` before opening a change.

@@ -44,7 +44,7 @@ The evidence-first prompt encodes six controls:
 ## Review process
 
 1. Normalize each source into non-empty numbered lines.
-2. Write a focused analytical question and a human-authored gold extraction.
+2. Write a focused analytical question and a manually specified gold extraction.
 3. Render the prompt and source to inspect the exact model input.
 4. Run every prompt version with the same model and deterministic settings.
 5. Retain raw output, parsed predictions, hashes, runtime, and errors.
