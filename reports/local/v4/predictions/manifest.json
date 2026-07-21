@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-07-21T12:44:43.018108+00:00",
+  "provider": "OllamaProvider",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "v4",
+  "prompt_sha256": "ad2a2ba62fa5fa502754c2f0f372cc4e9a0020d756d745b3cad35b21f5df94fb",
+  "dataset_sha256": "fa48159815eea77be3322f7a2faeecc6a2dc0232776754bbb0d56e877115dff8",
+  "case_count": 3,
+  "successful_cases": 3,
+  "failed_cases": 0,
+  "elapsed_seconds": 113.838,
+  "failures": []
+}

@@ -1,0 +1,83 @@
+{
+  "document_id": "north-corridor-rail",
+  "prompt_version": "v1",
+  "facts": [
+    {
+      "metric": "total_capital_expenditure",
+      "value": "420",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "as of 14 February 2026",
+      "status": "approved",
+      "evidence_line_ids": [
+        "north-corridor-rail:L003"
+      ],
+      "note": null
+    },
+    {
+      "metric": "committed_expenditure",
+      "value": "176",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "as of 14 February 2026",
+      "status": "committed",
+      "evidence_line_ids": [
+        "north-corridor-rail:L004"
+      ],
+      "note": null
+    },
+    {
+      "metric": "annual_maintenance_operating_expenditure",
+      "value": "11.8",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2030 onwards",
+      "status": "forecast",
+      "evidence_line_ids": [
+        "north-corridor-rail:L005"
+      ],
+      "note": null
+    },
+    {
+      "metric": "passenger_demand_increase",
+      "value": "18",
+      "unit": "%",
+      "currency": null,
+      "period": "2025 baseline to 2032",
+      "status": "assumption",
+      "evidence_line_ids": [
+        "north-corridor-rail:L006"
+      ],
+      "note": null
+    },
+    {
+      "metric": "net_present_value_base_case",
+      "value": "74",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "at a 4.5% discount rate",
+      "status": "forecast",
+      "evidence_line_ids": [
+        "north-corridor-rail:L007"
+      ],
+      "note": null
+    },
+    {
+      "metric": "net_present_value_downside_case",
+      "value": "-12",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "at a 4.5% discount rate, assuming two-year delay",
+      "status": "forecast",
+      "evidence_line_ids": [
+        "north-corridor-rail:L008"
+      ],
+      "note": null
+    }
+  ],
+  "conflicts": [],
+  "summary": "The current approved capital expenditure for the North Corridor Rail Upgrade is EUR 420 million, superseding an earlier estimate of EUR 390 million. The committed expenditure stands at EUR 176 million as of the approval date. Operating costs and demand assumptions are forecasted with a base case NPV of EUR 74 million and a downside scenario of negative EUR 12 million.",
+  "limitations": [
+    "No audited post-completion actuals available"
+  ]
+}

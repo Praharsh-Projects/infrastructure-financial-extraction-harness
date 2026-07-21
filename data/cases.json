@@ -1,0 +1,14 @@
+[
+  {
+    "document_id": "north-corridor-rail",
+    "question": "Extract the current and superseded capital allocation values, committed expenditure, operating-cost and demand assumptions, and the stated NPV scenarios. Identify which capital value governs and why."
+  },
+  {
+    "document_id": "east-grid-connection",
+    "question": "Extract the approved, committed, uncommitted, contingency, supplier-estimate, operating, capacity, and grant figures. Distinguish approvals from estimates and assumptions, and flag competing project-cost values."
+  },
+  {
+    "document_id": "river-link-highway",
+    "question": "Extract historical financial performance, the revenue forecast, net debt, and the seller and engineer traffic assumptions. Identify conflicting traffic-growth assumptions and unavailable valuation inputs."
+  }
+]

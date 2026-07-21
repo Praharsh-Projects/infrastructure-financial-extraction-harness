@@ -1,0 +1,107 @@
+{
+  "document_id": "east-grid-connection",
+  "prompt_version": "v4",
+  "facts": [
+    {
+      "metric": "total_capital_budget",
+      "value": "185",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2026",
+      "status": "approved",
+      "evidence_line_ids": [
+        "east-grid-connection:L002"
+      ],
+      "note": null
+    },
+    {
+      "metric": "committed_capital_expenditure",
+      "value": "112",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2026",
+      "status": "committed",
+      "evidence_line_ids": [
+        "east-grid-connection:L003"
+      ],
+      "note": null
+    },
+    {
+      "metric": "uncommitted_capital_budget",
+      "value": "73",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2026",
+      "status": "approved",
+      "evidence_line_ids": [
+        "east-grid-connection:L004"
+      ],
+      "note": null
+    },
+    {
+      "metric": "contingency",
+      "value": "14",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2026",
+      "status": "approved",
+      "evidence_line_ids": [
+        "east-grid-connection:L005"
+      ],
+      "note": null
+    },
+    {
+      "metric": "supplier_estimate",
+      "value": "192",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2026",
+      "status": "estimate",
+      "evidence_line_ids": [
+        "east-grid-connection:L006"
+      ],
+      "note": null
+    },
+    {
+      "metric": "grid_connection_capacity",
+      "value": "1.2",
+      "unit": "gw",
+      "currency": null,
+      "period": "2028",
+      "status": "forecast",
+      "evidence_line_ids": [
+        "east-grid-connection:L007"
+      ],
+      "note": null
+    },
+    {
+      "metric": "annual_network_opex",
+      "value": "4.6",
+      "unit": "eur_million_per_year",
+      "currency": "EUR",
+      "period": "2029 onwards",
+      "status": "forecast",
+      "evidence_line_ids": [
+        "east-grid-connection:L008"
+      ],
+      "note": null
+    },
+    {
+      "metric": "expected_capital_grant",
+      "value": "24",
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "not specified",
+      "status": "assumption",
+      "evidence_line_ids": [
+        "east-grid-connection:L009"
+      ],
+      "note": null
+    }
+  ],
+  "conflicts": [],
+  "summary": "The document provides approved and forecasted values for the East Grid Connection project, including capital budget, committed expenditure, uncommitted budget, contingency, grid connection capacity, operating expenses, and a grant assumption. No competing or superseded values were found.",
+  "limitations": [
+    "No actual programme expenditure is reported in this paper."
+  ]
+}

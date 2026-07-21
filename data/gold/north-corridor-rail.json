@@ -1,0 +1,97 @@
+{
+  "document_id": "north-corridor-rail",
+  "prompt_version": "gold",
+  "facts": [
+    {
+      "metric": "total_capital_expenditure",
+      "value": 390,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2024 concept note at 2026 prices",
+      "status": "superseded",
+      "evidence_line_ids": ["north-corridor-rail:L002"],
+      "note": "Superseded and excluded from the current approval."
+    },
+    {
+      "metric": "total_capital_expenditure",
+      "value": 420,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "14 February 2026 approval at 2026 prices",
+      "status": "approved",
+      "evidence_line_ids": ["north-corridor-rail:L003"],
+      "note": "Current approved total including contingency."
+    },
+    {
+      "metric": "contingency",
+      "value": 38,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "14 February 2026 approval at 2026 prices",
+      "status": "approved",
+      "evidence_line_ids": ["north-corridor-rail:L003"],
+      "note": "Included within total approved capital expenditure."
+    },
+    {
+      "metric": "committed_capital_expenditure",
+      "value": 176,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "14 February 2026 approval date",
+      "status": "committed",
+      "evidence_line_ids": ["north-corridor-rail:L004"],
+      "note": "Construction contracts committed at approval."
+    },
+    {
+      "metric": "annual_maintenance_opex",
+      "value": 11.8,
+      "unit": "eur_million_per_year",
+      "currency": "EUR",
+      "period": "from full service in 2030",
+      "status": "forecast",
+      "evidence_line_ids": ["north-corridor-rail:L005"],
+      "note": "Operating-model forecast."
+    },
+    {
+      "metric": "passenger_demand_growth",
+      "value": 18,
+      "unit": "percent",
+      "currency": null,
+      "period": "2032 versus 2025 baseline",
+      "status": "assumption",
+      "evidence_line_ids": ["north-corridor-rail:L006"],
+      "note": "Base-case passenger-demand assumption."
+    },
+    {
+      "metric": "net_present_value",
+      "value": 74,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "approved base case at 4.5 percent nominal discount rate",
+      "status": "forecast",
+      "evidence_line_ids": ["north-corridor-rail:L007"],
+      "note": "Base-case projected NPV."
+    },
+    {
+      "metric": "net_present_value",
+      "value": -12,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "downside case with two-year delay",
+      "status": "forecast",
+      "evidence_line_ids": ["north-corridor-rail:L008"],
+      "note": "Downside-case projected NPV."
+    }
+  ],
+  "conflicts": [
+    {
+      "metric": "total_capital_expenditure",
+      "values": [390, 420],
+      "evidence_line_ids": ["north-corridor-rail:L002", "north-corridor-rail:L003"],
+      "governing_value": 420,
+      "resolution": "EUR 420 million is the current approved value; EUR 390 million is explicitly superseded."
+    }
+  ],
+  "summary": "The current approved capital expenditure is EUR 420 million, replacing EUR 390 million, with EUR 176 million committed. The source also states operating, demand, and NPV scenarios.",
+  "limitations": ["No audited post-completion actuals are available because construction has not started."]
+}

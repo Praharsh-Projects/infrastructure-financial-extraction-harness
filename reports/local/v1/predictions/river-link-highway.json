@@ -1,0 +1,109 @@
+{
+  "document_id": "river-link-highway",
+  "prompt_version": "v1",
+  "facts": [
+    {
+      "metric": "toll_revenue_actual",
+      "value": "68.4",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "year ended 31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": [
+        "river-link-highway:L002"
+      ],
+      "note": null
+    },
+    {
+      "metric": "ebitda_actual",
+      "value": "21.7",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "year ended 31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": [
+        "river-link-highway:L003"
+      ],
+      "note": null
+    },
+    {
+      "metric": "maintenance_capex_actual",
+      "value": "9.2",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "year ended 31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": [
+        "river-link-highway:L004"
+      ],
+      "note": null
+    },
+    {
+      "metric": "toll_revenue_forecast",
+      "value": "74",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "2026 financial year",
+      "status": "forecast",
+      "evidence_line_ids": [
+        "river-link-highway:L005"
+      ],
+      "note": null
+    },
+    {
+      "metric": "net_debt",
+      "value": "146",
+      "unit": "eur",
+      "currency": "EUR",
+      "period": "31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": [
+        "river-link-highway:L006"
+      ],
+      "note": null
+    },
+    {
+      "metric": "traffic_growth_seller_assumption",
+      "value": "6",
+      "unit": "%",
+      "currency": null,
+      "period": "2026 to 2030",
+      "status": "assumption",
+      "evidence_line_ids": [
+        "river-link-highway:L007"
+      ],
+      "note": null
+    },
+    {
+      "metric": "traffic_growth_engineer_assumption",
+      "value": "2.5",
+      "unit": "%",
+      "currency": null,
+      "period": "2026 to 2030",
+      "status": "assumption",
+      "evidence_line_ids": [
+        "river-link-highway:L008"
+      ],
+      "note": null
+    }
+  ],
+  "conflicts": [
+    {
+      "metric": "traffic_growth_assumption",
+      "values": [
+        "6",
+        "2.5"
+      ],
+      "evidence_line_ids": [
+        "river-link-highway:L007",
+        "river-link-highway:L008"
+      ],
+      "governing_value": null,
+      "resolution": "The governing value is not specified as both assumptions are provided without preference."
+    }
+  ],
+  "summary": "The document provides actual financial performance for the year ended 31 December 2025, including toll revenue of EUR 68.4 million and EBITDA of EUR 21.7 million. It also includes a forecasted toll revenue of EUR 74 million for the 2026 financial year. The seller's traffic growth assumption is 6% annually from 2026 to 2030, while the independent engineer assumes an average annual growth of 2.5%. No approved traffic forecast beyond these assumptions exists.",
+  "limitations": [
+    "The proposed acquisition price and valuation multiple are not provided."
+  ]
+}

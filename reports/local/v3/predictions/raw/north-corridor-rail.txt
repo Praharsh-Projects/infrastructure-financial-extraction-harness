@@ -1,0 +1,87 @@
+{
+  "document_id": "north-corridor-rail",
+  "prompt_version": "v3",
+  "facts": [
+    {
+      "metric": "total_capital_expenditure",
+      "value": 420,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "approval date: 14 February 2026",
+      "status": "approved",
+      "evidence_line_ids": ["north-corridor-rail:L003"],
+      "note": null
+    },
+    {
+      "metric": "total_capital_expenditure",
+      "value": 390,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2024 concept note",
+      "status": "superseded",
+      "evidence_line_ids": ["north-corridor-rail:L002"],
+      "note": null
+    },
+    {
+      "metric": "committed_capital_expenditure",
+      "value": 176,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "approval date: 14 February 2026",
+      "status": "committed",
+      "evidence_line_ids": ["north-corridor-rail:L004"],
+      "note": null
+    },
+    {
+      "metric": "annual_maintenance_opex",
+      "value": 11.8,
+      "unit": "eur_million_per_year",
+      "currency": "EUR",
+      "period": "2030 and beyond",
+      "status": "forecast",
+      "evidence_line_ids": ["north-corridor-rail:L005"],
+      "note": null
+    },
+    {
+      "metric": "passenger_demand_growth",
+      "value": 18,
+      "unit": "%",
+      "currency": null,
+      "period": "2025 baseline to 2032",
+      "status": "assumption",
+      "evidence_line_ids": ["north-corridor-rail:L006"],
+      "note": null
+    },
+    {
+      "metric": "net_present_value",
+      "value": 74,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "base case at a 4.5% discount rate",
+      "status": "forecast",
+      "evidence_line_ids": ["north-corridor-rail:L007"],
+      "note": null
+    },
+    {
+      "metric": "net_present_value",
+      "value": -12,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "downside case at a 4.5% discount rate, assuming two-year delay",
+      "status": "forecast",
+      "evidence_line_ids": ["north-corridor-rail:L008"],
+      "note": null
+    }
+  ],
+  "conflicts": [
+    {
+      "metric": "total_capital_expenditure",
+      "values": [420, 390],
+      "evidence_line_ids": ["north-corridor-rail:L003", "north-corridor-rail:L002"],
+      "governing_value": null,
+      "resolution": "neither value governs as the superseded figure is not to be used for current approval"
+    }
+  ],
+  "summary": "The document outlines the approved total capital expenditure of EUR 420 million, with a superseded earlier estimate of EUR 390 million. The approved expenditure includes EUR 38 million contingency and EUR 176 million in committed contracts. Forecasted annual maintenance operating expenditure is EUR 11.8 million starting from 2030, and passenger demand growth assumptions are set at 18% above the 2025 baseline by 2032. The net present value scenarios show a base case of EUR 74 million and a downside scenario of negative EUR 12 million.",
+  "limitations": ["missing or ambiguous information about uncommitted capital budget, maintenance capital expenditure, grid connection capacity, expected capital grant, toll revenue, EBITDA, net debt, forecast toll revenue, average annual traffic growth"]
+}

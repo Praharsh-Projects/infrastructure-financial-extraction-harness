@@ -1,0 +1,87 @@
+{
+  "document_id": "river-link-highway",
+  "prompt_version": "gold",
+  "facts": [
+    {
+      "metric": "toll_revenue",
+      "value": 68.4,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "year ended 31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": ["river-link-highway:L002"],
+      "note": "Audited toll revenue."
+    },
+    {
+      "metric": "ebitda",
+      "value": 21.7,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "year ended 31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": ["river-link-highway:L003"],
+      "note": "Audited EBITDA."
+    },
+    {
+      "metric": "maintenance_capital_expenditure",
+      "value": 9.2,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2025 financial year",
+      "status": "actual",
+      "evidence_line_ids": ["river-link-highway:L004"],
+      "note": "Actual maintenance capital expenditure."
+    },
+    {
+      "metric": "forecast_toll_revenue",
+      "value": 74,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "2026 financial year",
+      "status": "forecast",
+      "evidence_line_ids": ["river-link-highway:L005"],
+      "note": "Management forecast."
+    },
+    {
+      "metric": "net_debt",
+      "value": 146,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "31 December 2025",
+      "status": "actual",
+      "evidence_line_ids": ["river-link-highway:L006"],
+      "note": "Reported net debt."
+    },
+    {
+      "metric": "average_annual_traffic_growth",
+      "value": 6,
+      "unit": "percent",
+      "currency": null,
+      "period": "seller acquisition model, 2026-2030",
+      "status": "assumption",
+      "evidence_line_ids": ["river-link-highway:L007"],
+      "note": "Seller acquisition-model assumption."
+    },
+    {
+      "metric": "average_annual_traffic_growth",
+      "value": 2.5,
+      "unit": "percent",
+      "currency": null,
+      "period": "independent engineer base case, 2026-2030",
+      "status": "assumption",
+      "evidence_line_ids": ["river-link-highway:L008"],
+      "note": "Independent engineer base-case assumption."
+    }
+  ],
+  "conflicts": [
+    {
+      "metric": "average_annual_traffic_growth",
+      "values": [6, 2.5],
+      "evidence_line_ids": ["river-link-highway:L007", "river-link-highway:L008"],
+      "governing_value": null,
+      "resolution": "The source provides competing assumptions and does not designate either as an approved traffic forecast."
+    }
+  ],
+  "summary": "The source reports 2025 revenue, EBITDA, maintenance capital expenditure, and net debt, plus a 2026 revenue forecast. Seller and engineer traffic-growth assumptions differ materially.",
+  "limitations": ["No approved traffic forecast is provided.", "The acquisition price is unavailable, so no valuation multiple can be extracted or calculated."]
+}

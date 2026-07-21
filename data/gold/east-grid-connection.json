@@ -1,0 +1,97 @@
+{
+  "document_id": "east-grid-connection",
+  "prompt_version": "gold",
+  "facts": [
+    {
+      "metric": "total_capital_budget",
+      "value": 185,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "8 April 2026 approval at 2026 prices",
+      "status": "approved",
+      "evidence_line_ids": ["east-grid-connection:L002"],
+      "note": "Board-approved programme budget."
+    },
+    {
+      "metric": "committed_capital_expenditure",
+      "value": 112,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "8 April 2026 paper at 2026 prices",
+      "status": "committed",
+      "evidence_line_ids": ["east-grid-connection:L003"],
+      "note": "Signed engineering and procurement contracts."
+    },
+    {
+      "metric": "uncommitted_capital_budget",
+      "value": 73,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "8 April 2026 paper at 2026 prices",
+      "status": "approved",
+      "evidence_line_ids": ["east-grid-connection:L004"],
+      "note": "Explicitly stated uncommitted portion of the approved budget."
+    },
+    {
+      "metric": "contingency",
+      "value": 14,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "8 April 2026 approval at 2026 prices",
+      "status": "approved",
+      "evidence_line_ids": ["east-grid-connection:L005"],
+      "note": "Included within, rather than added to, the approved budget."
+    },
+    {
+      "metric": "total_capital_budget",
+      "value": 192,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "later supplier submission at 2026 prices",
+      "status": "estimate",
+      "evidence_line_ids": ["east-grid-connection:L006"],
+      "note": "Supplier estimate that has not been approved."
+    },
+    {
+      "metric": "grid_connection_capacity",
+      "value": 1.2,
+      "unit": "gw",
+      "currency": null,
+      "period": "2028 operating plan",
+      "status": "forecast",
+      "evidence_line_ids": ["east-grid-connection:L007"],
+      "note": "Forecast grid connection capacity."
+    },
+    {
+      "metric": "annual_network_opex",
+      "value": 4.6,
+      "unit": "eur_million_per_year",
+      "currency": "EUR",
+      "period": "from 2029",
+      "status": "forecast",
+      "evidence_line_ids": ["east-grid-connection:L008"],
+      "note": "Forecast annual network operating expenditure."
+    },
+    {
+      "metric": "expected_capital_grant",
+      "value": 24,
+      "unit": "eur_million",
+      "currency": "EUR",
+      "period": "financing case at 2026 prices",
+      "status": "assumption",
+      "evidence_line_ids": ["east-grid-connection:L009"],
+      "note": "Expected grant has not been awarded."
+    }
+  ],
+  "conflicts": [
+    {
+      "metric": "total_capital_budget",
+      "values": [185, 192],
+      "evidence_line_ids": ["east-grid-connection:L002", "east-grid-connection:L006"],
+      "governing_value": 185,
+      "resolution": "EUR 185 million remains the approved budget; EUR 192 million is an unapproved supplier estimate."
+    }
+  ],
+  "summary": "The board approved EUR 185 million, of which EUR 112 million is committed and EUR 73 million remains uncommitted. A later EUR 192 million supplier estimate is not approved.",
+  "limitations": ["No actual programme expenditure is reported.", "The expected capital grant has not been awarded."]
+}
